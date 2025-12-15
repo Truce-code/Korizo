@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KORIZO — Cute Things Coming Soon</title>
+  <link rel="icon" href="/korizo-logo.jpeg">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts (Korean cute vibe) -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .brand-font { font-family: 'Baloo 2', cursive; }
+  </style>
+</head>
+<body class="bg-[#FFF6EE] text-[#5A3E2B] overflow-hidden">
+
+  <!-- Content -->
+  <main class="min-h-screen flex flex-col justify-between px-6 md:px-20 py-10">
+
+    <!-- Top -->
+    <header class="flex justify-between items-center">
+      <h1 class="brand-font text-2xl tracking-wide">KORIZO</h1>
+      <span class="text-xs uppercase tracking-widest">Launching Soon</span>
+
+    </header>
+
+    <!-- Center -->
+    <section class="flex flex-col items-center text-center max-w-2xl mx-auto">
+
+      <!-- Logo -->
+      <img src="korizo-logo.jpeg" alt="Korizo Logo" class="w-40 mb-6 opacity-0" id="logo" />
+
+      <h2 class="brand-font text-4xl md:text-6xl leading-tight mb-4 opacity-0" id="hero-title">
+        Little Joys,
+        <br class="hidden md:block" /> Everyday Delights ✨
+      </h2>
+      
+      <p class="text-[#7A5A44] max-w-md mb-8 opacity-0" id="hero-text">
+        Stationery, mobile covers, jewelry, bags, gift boxes & more —
+        a cozy place for cute everyday finds.
+      </p>
+      
+
+      <!-- CTA (Web3Forms) -->
+<form action="https://api.web3forms.com/submit" method="POST" class="flex flex-col sm:flex-row gap-4 w-full max-w-md opacity-0" id="hero-form">
+    <!-- REQUIRED: Web3Forms Access Key -->
+    <input type="hidden" name="access_key" value="4346948d-2e73-42b1-aa4a-a10f1226f44b" />
+    
+    
+    <!-- Optional settings -->
+    <input type="hidden" name="subject" value="New Korizo Launch Notification Signup" />
+    <input type="hidden" name="from_name" value="Korizo Coming Soon" />
+    
+    
+    <input
+    type="email"
+    name="email"
+    required
+    placeholder="Your email 💌"
+    class="flex-1 px-4 py-3 bg-white border border-[#E8CBB5] rounded-full focus:outline-none"
+    />
+    
+    
+    <button
+    type="submit"
+    class="px-6 py-3 bg-[#F4A6A0] text-white rounded-full hover:bg-[#ee8f88] transition"
+    >
+    Notify Me
+    </button>
+    </form>
+    </section>
+
+    <!-- Bottom -->
+    <footer class="flex justify-between items-center text-xs text-[#7A5A44]">
+      <span>© 2025 Korizo</span>
+      <div class="flex gap-4">
+        <a href="#" class="hover:underline">Instagram</a>
+        <a href="#" class="hover:underline">WhatsApp</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Animations -->
+  <script>
+    gsap.to('#logo', { opacity: 1, y: -10, duration: 1 })
+    gsap.to('#hero-title', { opacity: 1, y: -10, duration: 1, delay: 0.2 })
+    gsap.to('#hero-text', { opacity: 1, y: -10, duration: 1, delay: 0.4 })
+    gsap.to('#hero-form', { opacity: 1, y: -10, duration: 1, delay: 0.6 })
+  </script>
+
+</body>
+</html>
